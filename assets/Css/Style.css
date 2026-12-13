@@ -252,12 +252,17 @@ ul {
 }
 
 .container-mobile {
-    display: none;
-    width: 25%;
-    height: 100%;
-    background-color: gray;
-    position: absolute;
+    position: fixed;
     top: 0;
+    left: -100%;
+    width: 280px;
+    height: 100vh;
+    background-color: #262626;
+    z-index: 1000;
+    transition: left 0.3s ease;
+}
+
+.container-mobile.active {
     left: 0;
 }
 
@@ -271,15 +276,11 @@ ul {
     cursor: pointer;
 }
 
-.mobileSection img:focus {
-    display: block;
-}
-
 .main-nav-mobile {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 3;
+    gap: 1.5rem;
     padding: 0.9rem 0 0 1.5rem;
 }
 
