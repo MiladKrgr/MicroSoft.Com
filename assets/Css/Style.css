@@ -30,10 +30,11 @@ ul {
 .Main-Nav {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     height: 60px;
     padding: 20px 0;
     font-size: 15px;
+    position: relative;
 }
 
 .Main-Nav .Logo {
@@ -250,30 +251,28 @@ ul {
     margin-bottom: 20px;
 }
 
-@media (max-width : 768px) {
-    .Container {
-        width: 100%;
-    }
-
-    .Main-Nav {
-        flex-wrap: wrap;
-        padding-bottom: 30px;
-    }
-
-    .Home-Cards {
-        width: 1005px;
-        flex-wrap: wrap;
-
-    }
-}
-
 .container-mobile {
+    display: none;
     width: 25%;
     height: 100%;
     background-color: gray;
     position: absolute;
     top: 0;
     left: 0;
+}
+
+.mobileSection img {
+    display: none;
+    position: absolute;
+    top: 0rem;
+    left: 0rem;
+    width: 50px;
+    height: 60px;
+    cursor: pointer;
+}
+
+.mobileSection img:focus {
+    display: block;
 }
 
 .main-nav-mobile {
@@ -312,7 +311,36 @@ ul {
     cursor: pointer;
 }
 
-.container-mobile img {
-    width: 60px;
-    height: 60px;
+@media (max-width : 768px) {
+    .Container {
+        width: 100%;
+    }
+
+    .mobileSection {
+        display: block;
+    }
+
+    .mobileSection img {
+        width: 50px;
+        height: 60px;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+     .Main-Nav .Main-Menu {
+        display: none !important;
+    }
+
+    .Main-Nav {
+        flex-wrap: wrap;
+        padding-bottom: 30px;
+    }
+
+    .Home-Cards {
+        width: 1005px;
+        flex-wrap: wrap;
+
+    }
 }
