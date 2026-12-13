@@ -250,7 +250,7 @@ ul {
     margin-bottom: 20px;
 }
 
-@media (max-width : 551px) {
+@media (max-width : 768px) {
     .Container{
         width: 100%;
     }
@@ -259,6 +259,29 @@ ul {
         padding-bottom:30px ;
     }
     .Home-Cards{
+        width:1005px;
         flex-wrap: wrap;
+        
     }
+}
+
+.container-mobile {
+    width: 25%;
+    height: 100%;
+    background-color: gray;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.main-nav-mobile {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.container-mobile img {
+    width: 35px;
+    height: 35px;
 }
