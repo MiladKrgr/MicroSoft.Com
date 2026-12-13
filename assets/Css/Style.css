@@ -251,17 +251,19 @@ ul {
 }
 
 @media (max-width : 768px) {
-    .Container{
+    .Container {
         width: 100%;
     }
-    .Main-Nav{
+
+    .Main-Nav {
         flex-wrap: wrap;
-        padding-bottom:30px ;
+        padding-bottom: 30px;
     }
-    .Home-Cards{
-        width:1005px;
+
+    .Home-Cards {
+        width: 1005px;
         flex-wrap: wrap;
-        
+
     }
 }
 
@@ -277,11 +279,40 @@ ul {
 .main-nav-mobile {
     display: flex;
     flex-direction: column;
-    justify-content: space-around;
+    align-items: flex-start;
+    gap: 3;
+    padding: 0.9rem 0 0 1.5rem;
+}
+
+.main-menu-mobile {
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    padding-top: 1rem;
+    line-height: 3;
+}
+
+.main-menu-mobile li a {
+    color: #fff;
+}
+
+.main-menu-mobile li a:hover {
+    border-bottom: 2px solid #fff;
+}
+
+.close-btn {
+    display: flex;
+    justify-content: center;
     align-items: center;
+    width: 35px;
+    height: 35px;
+    background: transparent;
+    line-height: 1;
+    border: none;
+    cursor: pointer;
 }
 
 .container-mobile img {
-    width: 35px;
-    height: 35px;
+    width: 60px;
+    height: 60px;
 }
