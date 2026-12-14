@@ -330,7 +330,7 @@ ul {
         align-items: center;
     }
 
-     .Main-Nav .Main-Menu {
+    .Main-Nav .Main-Menu {
         display: none !important;
     }
 
@@ -340,8 +340,9 @@ ul {
     }
 
     .Home-Cards {
-        width: 1005px;
-        flex-wrap: wrap;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+        padding: 1rem;
 
     }
 }
